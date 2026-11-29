@@ -1,10 +1,12 @@
 <div align="center">
 
+<p><b>简体中文</b> · <a href="README.en.md">English</a></p>
+
 # 用户中心 · 软件工程实战书 + 完整实现
 
-**一本书 + 一个真实跑通的全栈项目:通过「用户中心」,学会现代技术栈、软件工程方法论与团队协作。**
+**一本书 + 一个真实跑通的全栈项目：通过「用户中心」，学会现代技术栈、软件工程方法论与团队协作。**
 
-书里讲的每一步,仓库里都有对应的真实代码——理论与实现互相印证。
+书里讲的每一步，仓库里都有对应的真实代码——理论与实现互相印证。
 
 <br>
 
@@ -14,7 +16,7 @@
 
 [![在线阅读](https://img.shields.io/badge/在线阅读-Read_Online-6c63ff?style=for-the-badge&logo=readthedocs&logoColor=white)](https://wohuishuo.github.io/user-center-team-project/)
 [![Stars](https://img.shields.io/github/stars/wohuishuo/user-center-team-project?style=for-the-badge&logo=github&color=6c63ff)](https://github.com/wohuishuo/user-center-team-project/stargazers)
-[![CI](https://img.shields.io/github/actions/workflow/status/wohuishuo/user-center-team-project/user-center-ci.yml?style=for-the-badge&label=CI&color=48cfad)](https://github.com/wohuishuo/user-center-team-project/actions/workflows/user-center-ci.yml)
+[![Web Book](https://img.shields.io/github/actions/workflow/status/wohuishuo/user-center-team-project/deploy.yml?style=for-the-badge&label=Web%20Book&color=48cfad)](https://github.com/wohuishuo/user-center-team-project/actions/workflows/deploy.yml)
 [![Last Commit](https://img.shields.io/github/last-commit/wohuishuo/user-center-team-project?style=for-the-badge&color=fed766)](https://github.com/wohuishuo/user-center-team-project/commits/main)
 
 [![Java](https://img.shields.io/badge/Java-21_LTS-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org/)
@@ -40,7 +42,7 @@
 
 > 《软件工程基础》课程团队项目。我们没有止步于交作业:先写了一本书讲清"该怎么做",再**严格照书把项目实现出来**——书中每章末尾都能找到对应的真实代码。
 
-> 🛰️ **它还有续集**:本项目现在同时是 [书域 BookRealm](https://github.com/wohuishuo/book-realm) 电子书平台的**登录模块(MVP-0)**——平台里的 Android 阅读 App、书库、AI 问答等服务,都用这里的接口做统一登录。一个项目,两门课,真实复用。
+> 🛰️ **后续演进**：该项目作为统一认证核心模块，被进一步演进和复用于已归档的跨平台教学示范仓库 [Spring + Android Reading Platform Demo](https://github.com/wohuishuo/spring-android-reading-demo)，为其提供统一 JWT 登录与事件发布能力。
 
 ## 功能一览
 
