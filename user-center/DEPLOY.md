@@ -52,5 +52,5 @@ docker compose down -v         # ⚠️ 连数据一起删(慎用)
 
 ## CI
 
-[`.github/workflows/user-center-ci.yml`](../.github/workflows/user-center-ci.yml):push 改动 `user-center/` 时,
+[`.github/workflows/user-center-quality.yml`](../.github/workflows/user-center-quality.yml):push 改动 `user-center/` 时,
 自动在云端验证前后端能否构建——"提交即构建"的质量闸门。
